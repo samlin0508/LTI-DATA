@@ -560,8 +560,8 @@
   {
     "year": 2026,
     "month": 10,
-    "eps": 1.15,
-    "eps_month": 0.15
+    "eps": 1.25,
+    "eps_month": 0.1
   },
   {
     "year": 2026,
