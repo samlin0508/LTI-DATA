@@ -273,6 +273,10 @@
             "id": "investorConference",
             "keywords": ["法人說明會"]
         }],
+        "subsidiaries": [{
+            "id": "2834",
+            "name": "台企銀"
+        }],
         "trackEtfWeightChanges": true,
         "tagPriorityInCMoney": 9,
         "fetchShareholdingDispersion": true,
@@ -336,6 +340,10 @@
         }, {
             "id": "investorConference",
             "keywords": ["法人說明會"]
+        }],
+        "subsidiaries": [{
+            "id": "2801",
+            "name": "彰銀"
         }],
         "trackEtfWeightChanges": true,
         "tagPriorityInCMoney": 9,
