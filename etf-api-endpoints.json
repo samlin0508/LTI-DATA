@@ -5,7 +5,8 @@
         "method": "POST",
         "payload": {
             "fundId": "195"
-        }
+        },
+        "fetchDividends": true
     },
     {
         "etf": "00878",
