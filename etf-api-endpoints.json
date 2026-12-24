@@ -11,7 +11,8 @@
     {
         "etf": "00878",
         "endpoint": "https://cwapi.cathaysite.com.tw/api/ETF/GetETFDetailStockList?FundCode=CN&SearchDate=",
-        "method": "GET"
+        "method": "GET",
+        "fetchDividends": true
     },
     {
         "etf": "0050",
@@ -21,12 +22,14 @@
     {
         "etf": "0056",
         "endpoint": "https://etfapi.yuantaetfs.com/ectranslation/api/bridge?APIType=ETFAPI&CompanyName=YUANTAFUNDS&PageName=%2Fproduct%2Fdetail%2F0056%2Fratio&DeviceId=42cd8ce0-3bef-4492-a2d4-89d01362c65e&FuncId=PCF%2FDaily&AppName=ETF&Device=3&Platform=ETF&ticker=0056",
-        "method": "GET"
+        "method": "GET",
+        "fetchDividends": true
     },
     {
         "etf": "00918",
         "endpoint": "https://www.uobam.com.tw/json/reply/WebSitePcfRequest?fundID=88329556&pcfDate=",
-        "method": "GET"
+        "method": "GET",
+        "fetchDividends": true
     },
     {
         "etf": "00713",
